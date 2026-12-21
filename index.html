@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Celebration House | Birthday Party Decorations &amp; Celebration Items</title>
+  <meta name="description"
+    content="Celebration House — Make Every Celebration Special! Creative birthday party decorations, kids birthday themes, balloon arches, surprise setups, anniversary &amp; baby celebrations, and exciting party essentials.">
+  <meta name="keywords"
+    content="Celebration House, birthday party decoration, kids birthday decoration, balloon decoration, theme birthday setup, surprise birthday decoration, home birthday decoration, party items">
+  <meta name="author" content="Celebration House">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Celebration House | Make Every Celebration Special!">
+  <meta property="og:description"
+    content="From beautiful birthday decorations to exciting celebration essentials, we bring your special moments to life.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+
+  <!-- Favicon (Official Celebration House Logo) -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+
+  <!-- Google Fonts: Fredoka (Festive Display) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+
+  <!-- Bootstrap Icons 1.11.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- AOS (Animate On Scroll) 2.3.4 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Swiper.js 11 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- =========================================================
+       FIXED TOP NAVIGATION BAR
+       ========================================================= -->
+  <header class="fixed-top">
+    <nav id="mainNavbar" class="navbar navbar-expand-xl ch-navbar" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Celebration House Home">
+          <img src="images/logo.png" alt="Celebration House Official Logo" class="" style="width: 120px;">
+
+        </a>
+
+        <button class="navbar-toggler ch-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+          aria-label="Toggle navigation menu">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-xl-0 gap-xl-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Our Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#decorations">Decorations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#items">Celebration Items</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center mt-2 mt-xl-0">
+            <a href="#contact" class="btn ch-btn-cta">
+              <i class="bi bi-calendar-heart me-1"></i> Book Your Celebration
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="ch-hero position-relative overflow-hidden d-flex align-items-center">
+      <!-- Background Hero Photography -->
+      <div class="ch-hero-bg" style="background-image: url('images/hero.jpg');" role="img"
+        aria-label="Colourful birthday party balloon and backdrop setup"></div>
+      <!-- Gradient Overlays -->
+      <div class="ch-hero-overlay"></div>
+
+      <!-- Lightweight Canvas Falling Confetti -->
+      <canvas id="confettiCanvas" class="ch-confetti-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating Balloons Layer -->
+      <div class="ch-balloons-layer" aria-hidden="true">
+        <span class="ch-balloon ch-balloon-1"></span>
+        <span class="ch-balloon ch-balloon-2"></span>
+        <span class="ch-balloon ch-balloon-3"></span>
+        <span class="ch-balloon ch-balloon-4"></span>
+        <span class="ch-balloon ch-balloon-5"></span>
+        <span class="ch-balloon ch-balloon-6"></span>
+        <span class="ch-balloon ch-balloon-7"></span>
+        <span class="ch-balloon ch-balloon-8"></span>
+      </div>
+
+      <!-- Flowing Hero Corner Ribbons -->
+      <div class="ch-hero-ribbons" aria-hidden="true">
+        <svg class="ch-ribbon-svg ch-ribbon-left" viewBox="0 0 320 260" fill="none">
+          <path d="M-20,30 Q90,120 180,55 T310,120" stroke="#FFC928" stroke-width="7" stroke-linecap="round"
+            opacity="0.72" />
+          <path d="M-10,75 Q110,15 200,105 T300,45" stroke="#FF8A00" stroke-width="5" stroke-linecap="round"
+            opacity="0.65" />
+          <path d="M10,-10 Q60,95 140,145 T240,235" stroke="#FFF0F5" stroke-width="4" stroke-dasharray="10 8"
+            stroke-linecap="round" opacity="0.55" />
+        </svg>
+        <svg class="ch-ribbon-svg ch-ribbon-right" viewBox="0 0 320 260" fill="none">
+          <path d="M340,25 Q220,125 130,60 T10,130" stroke="#E51B23" stroke-width="7" stroke-linecap="round"
+            opacity="0.72" />
+          <path d="M330,80 Q210,15 120,110 T20,50" stroke="#FFC928" stroke-width="5" stroke-linecap="round"
+            opacity="0.7" />
+          <path d="M295,-10 Q245,95 165,150 T70,240" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="10 8"
+            stroke-linecap="round" opacity="0.5" />
+        </svg>
+      </div>
+
+      <div class="container position-relative z-2 py-5">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="ch-hero-badge mb-3" data-aos="fade-down">
+              <i class="bi bi-stars text-warning me-2"></i>
+              <span>Make Every Celebration Special!</span>
+            </div>
+
+            <h1 class="ch-hero-title mb-4" data-aos="fade-up">
+              Let's Make Your <span class="ch-highlight-gold">Celebration</span> Unforgettable!
+            </h1>
+
+            <p class="ch-hero-subtitle mb-4" data-aos="fade-up">
+              From beautiful birthday decorations to exciting celebration essentials, we bring your special moments to
+              life.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4" data-aos="fade-up">
+              <a href="#services" class="btn ch-btn-gold btn-lg">
+                <i class="bi bi-balloon-heart me-2"></i>Explore Our Services
+              </a>
+              <a href="#contact" class="btn ch-btn-red btn-lg">
+                <i class="bi bi-whatsapp me-2"></i>Book Your Celebration
+              </a>
+            </div>
+
+            <!-- Small Floating Labels (Mobile & Tablet friendly inline + desktop floating cards) -->
+            <div class="d-flex flex-wrap gap-2 d-lg-none mt-3" data-aos="fade-up">
+              <span class="ch-floating-pill"><i class="bi bi-palette-fill text-warning me-1"></i> Beautiful
+                Decorations</span>
+              <span class="ch-floating-pill"><i class="bi bi-cake2-fill text-danger me-1"></i> Special Birthday
+                Moments</span>
+              <span class="ch-floating-pill"><i class="bi bi-lightbulb-fill text-info me-1"></i> Creative Celebration
+                Ideas</span>
+            </div>
+          </div>
+
+          <!-- Right Side Hero Visual & Floating Labels -->
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="ch-hero-showcase position-relative" data-aos="zoom-in">
+              <div class="ch-hero-card-frame">
+                <img src="images/hero.jpg" alt="Beautiful Birthday Setup by Celebration House"
+                  class="img-fluid ch-hero-featured-img">
+              </div>
+
+              <!-- Required Floating Labels -->
+              <div class="ch-float-label ch-float-label-1">
+                <span class="ch-float-icon bg-warning text-dark"><i class="bi bi-palette-fill"></i></span>
+                <span>Beautiful Decorations</span>
+              </div>
+
+              <div class="ch-float-label ch-float-label-2">
+                <span class="ch-float-icon bg-danger text-white"><i class="bi bi-cake2-fill"></i></span>
+                <span>Special Birthday Moments</span>
+              </div>
+
+              <div class="ch-float-label ch-float-label-3">
+                <span class="ch-float-icon bg-primary text-white"><i class="bi bi-lightbulb-fill"></i></span>
+                <span>Creative Celebration Ideas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Layered Ribbon Wave Divider -->
+      <div class="ch-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 105" preserveAspectRatio="none">
+          <path class="ch-wave-ribbon-1" d="M0,32 C260,92 520,2 760,48 C1000,92 1220,18 1440,56 L1440,105 L0,105 Z"
+            fill="rgba(255, 201, 40, 0.38)"></path>
+          <path class="ch-wave-ribbon-2" d="M0,46 C280,10 540,95 820,42 C1080,-5 1260,72 1440,36 L1440,105 L0,105 Z"
+            fill="rgba(229, 27, 35, 0.28)"></path>
+          <path d="M0,52 C240,100 480,12 720,56 C960,100 1200,26 1440,60 L1440,105 L0,105 Z" fill="#FFFFFF"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT CELEBRATION HOUSE
+         ========================================================= -->
+    <section id="about" class="ch-section py-6 bg-white">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- Left Image -->
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="ch-about-media position-relative">
+              <div class="ch-about-blob" aria-hidden="true"></div>
+              <img src="images/about.jpg" alt="Welcome to Celebration House Birthday Arrangements"
+                class="img-fluid rounded-4 shadow-lg ch-about-img">
+              <div class="ch-about-badge-card shadow">
+                <div class="ch-about-badge-icon">
+                  <i class="bi bi-balloon-heart-fill"></i>
+                </div>
+                <div>
+                  <strong class="d-block fs-6 text-primary">Make Every Celebration Special!</strong>
+                  <span class="small text-muted">Birthdays, Surprises &amp; Party Essentials</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="ch-section-eyebrow">About Celebration House</span>
+            <h2 class="ch-section-title mt-2 mb-3">Welcome to <span class="text-danger">Celebration House</span></h2>
+            <p class="ch-lead-text mb-4">
+              At Celebration House, we believe every birthday and special moment deserves a beautiful celebration. We
+              arrange creative birthday decorations and provide exciting celebration essentials to make every occasion
+              memorable. From simple birthday surprises to stunning party setups, we help turn your ideas into beautiful
+              memories.
+            </p>
+
+            <!-- Small Experience / Highlight Cards -->
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="ch-highlight-card ch-hl-blue">
+                  <div class="ch-hl-icon"><i class="bi bi-stars"></i></div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Creative Birthday Themes</h3>
+                    <p class="small text-muted mb-0">Custom colour palettes, arches &amp; themed backdrops</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="ch-highlight-card ch-hl-red">
+                  <div class="ch-hl-icon"><i class="bi bi-house-heart-fill"></i></div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Home &amp; Venue Setups</h3>
+                    <p class="small text-muted mb-0">Cozy room surprises to full party hall arrangements</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="ch-highlight-card ch-hl-gold">
+                  <div class="ch-hl-icon"><i class="bi bi-gift-fill"></i></div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">All Party Essentials</h3>
+                    <p class="small text-muted mb-0">Balloons, banners, candles, poppers &amp; props</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="ch-highlight-card ch-hl-orange">
+                  <div class="ch-hl-icon"><i class="bi bi-emoji-smile-fill"></i></div>
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Joyful Memories</h3>
+                    <p class="small text-muted mb-0">Thoughtful details crafted for smiles &amp; photos</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#services" class="btn ch-btn-blue">
+                <i class="bi bi-grid-fill me-2"></i>View Decoration Services
+              </a>
+              <a href="#items" class="btn ch-btn-outline-red">
+                <i class="bi bi-bag-heart me-2"></i>Browse Celebration Items
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         OUR SERVICES SECTION
+         ========================================================= -->
+    <section id="services" class="ch-section ch-bg-pink py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">What We Arrange</span>
+          <h2 class="ch-section-title mt-2">Our Celebration <span class="text-primary">Services</span></h2>
+          <p class="text-muted mb-0">
+            Thoughtfully styled birthday setups, vibrant balloon decorations, and joyful celebration arrangements
+            crafted for every age and occasion.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service 1 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/birthday-party.jpg" alt="Birthday Party Decoration setup"
+                  class="ch-service-img">
+                <span class="ch-service-badge bg-danger">Popular</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Birthday Party Decoration</h3>
+                <p class="ch-service-desc">Beautiful birthday decoration arrangements for memorable celebrations.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Birthday Party Decoration" data-img="images/services/birthday-party.jpg"
+                  data-desc="Beautiful birthday decoration arrangements for memorable celebrations — complete with vibrant balloon garlands, Happy Birthday signage, cake table styling, and warm decorative lights.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/kids-birthday.jpg" alt="Kids Birthday Decoration setup"
+                  class="ch-service-img">
+                <span class="ch-service-badge bg-warning text-dark">Kids Favourite</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Kids Birthday Decoration</h3>
+                <p class="ch-service-desc">Creative and colourful birthday themes for children.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Kids Birthday Decoration" data-img="images/services/kids-birthday.jpg"
+                  data-desc="Creative and colourful birthday themes for children — playful rainbow balloons, cartoon/character cutouts, bright bunting, and joyful photo corners kids adore.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/balloon-decoration.jpg" alt="Balloon Decoration arches and bouquets"
+                  class="ch-service-img">
+                <span class="ch-service-badge bg-primary">Trending</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Balloon Decoration</h3>
+                <p class="ch-service-desc">Balloon arches, balloon bouquets and beautiful balloon setups.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn" data-service="Balloon Decoration"
+                  data-img="images/services/balloon-decoration.jpg"
+                  data-desc="Balloon arches, balloon bouquets and beautiful balloon setups — custom organic garlands, ceiling balloons, number foils, and metallic balloon pillars in your chosen palette.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/theme-birthday.jpg" alt="Theme-Based Birthday Setup" class="ch-service-img">
+                <span class="ch-service-badge ch-bg-orange">Custom</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Theme-Based Birthday Setup</h3>
+                <p class="ch-service-desc">Customized birthday decorations based on your favourite theme.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Theme-Based Birthday Setup" data-img="images/services/theme-birthday.jpg"
+                  data-desc="Customized birthday decorations based on your favourite theme — space, jungle safari, princess castle, superhero, carnival, or pastel floral setups tailored to your story.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/surprise-birthday.jpg" alt="Surprise Birthday Decoration"
+                  class="ch-service-img">
+                <span class="ch-service-badge bg-danger">Surprise</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Surprise Birthday Decoration</h3>
+                <p class="ch-service-desc">Special surprise arrangements for your loved ones.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Surprise Birthday Decoration" data-img="images/services/surprise-birthday.jpg"
+                  data-desc="Special surprise arrangements for your loved ones — midnight room surprises, hanging photo ribbons, helium ceiling balloons, fairy lights, and heartfelt celebratory details.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/home-birthday.jpg" alt="Home Birthday Decoration" class="ch-service-img">
+                <span class="ch-service-badge bg-primary">Cozy Setup</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Home Birthday Decoration</h3>
+                <p class="ch-service-desc">Beautiful birthday setups at your home.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Home Birthday Decoration" data-img="images/services/home-birthday.jpg"
+                  data-desc="Beautiful birthday setups at your home — transforming your living room, terrace, or bedroom wall into a festive celebration backdrop without any mess.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 7 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/anniversary.jpg" alt="Anniversary Celebration Decoration"
+                  class="ch-service-img">
+                <span class="ch-service-badge ch-bg-orange">Milestone</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Anniversary Celebration</h3>
+                <p class="ch-service-desc">Attractive decoration arrangements for special anniversary moments.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn"
+                  data-service="Anniversary Celebration" data-img="images/services/anniversary.jpg"
+                  data-desc="Attractive decoration arrangements for special anniversary moments — romantic balloon rings, glowing fairy curtains, floral touches, and Happy Anniversary banners.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Service 8 -->
+          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+            <article class="ch-service-card h-100">
+              <div class="ch-service-img-wrap">
+                <img src="images/services/baby-celebration.jpg" alt="Baby Celebration Decoration"
+                  class="ch-service-img">
+                <span class="ch-service-badge bg-warning text-dark">Sweet</span>
+              </div>
+              <div class="ch-service-body">
+                <h3 class="ch-service-title">Baby Celebration</h3>
+                <p class="ch-service-desc">Cute and creative celebration arrangements for baby-related occasions.</p>
+                <button type="button" class="btn ch-btn-explore service-explore-btn" data-service="Baby Celebration"
+                  data-img="images/services/baby-celebration.jpg"
+                  data-desc="Cute and creative celebration arrangements for baby-related occasions — baby showers, naming ceremonies, welcome baby home setups, and half-birthday milestones.">
+                  Explore More <i class="bi bi-arrow-right-short"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FEATURED DECORATIONS SLIDER (SWIPER GALLERY SLIDER)
+         ========================================================= -->
+    <section id="decorations" class="ch-section bg-white py-6">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-3"
+          data-aos="fade-up">
+          <div>
+            <span class="ch-section-eyebrow">Signature Arrangements</span>
+            <h2 class="ch-section-title mt-2 mb-0">Creative <span class="text-danger">Decorations</span> Showcase</h2>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn ch-swiper-nav-btn ch-dec-prev" aria-label="Previous decoration slide">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+            <button type="button" class="btn ch-swiper-nav-btn ch-dec-next" aria-label="Next decoration slide">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="swiper decorationSwiper pb-5" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/kids-1.jpg" alt="Jungle Safari Kids Birthday Backdrop">
+                <div class="ch-showcase-caption">
+                  <span class="badge bg-warning text-dark mb-2">Kids Birthday</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Jungle Safari Adventure</h3>
+                  <p class="small text-white-50 mb-0">Vibrant animal props, lush balloon arch &amp; custom cake pedestal
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/balloon-1.jpg" alt="Royal Blue and Gold Balloon Entrance Arch">
+                <div class="ch-showcase-caption">
+                  <span class="badge bg-primary mb-2">Balloon Decoration</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Royal Celebration Arch</h3>
+                  <p class="small text-white-50 mb-0">Bold royal blue, golden yellow &amp; celebration red organic
+                    balloons</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/theme-1.jpg" alt="Royal Colourful Garden Birthday Theme Setup">
+                <div class="ch-showcase-caption">
+                  <span class="badge ch-bg-orange mb-2">Theme Birthday</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Royal Garden Colour Theme</h3>
+                  <p class="small text-white-50 mb-0">Royal blue, gold, red &amp; coral balloon arch with fairy lights
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/surprise-1.jpg" alt="Surprise Birthday Room Setup">
+                <div class="ch-showcase-caption">
+                  <span class="badge bg-danger mb-2">Surprise Birthday</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Midnight Room Surprise</h3>
+                  <p class="small text-white-50 mb-0">Ceiling helium balloons, fairy lights &amp; marquee letters</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/home-1.jpg" alt="Home Living Room Birthday Decoration">
+                <div class="ch-showcase-caption">
+                  <span class="badge bg-primary mb-2">Home Decoration</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Cozy Living Room Celebration</h3>
+                  <p class="small text-white-50 mb-0">Foil balloons, curtain lights &amp; stylish wall backdrop</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="ch-showcase-slide">
+                <img src="images/gallery/anniversary-1.jpg" alt="Romantic Anniversary Celebration Setup">
+                <div class="ch-showcase-caption">
+                  <span class="badge bg-danger mb-2">Anniversary Decoration</span>
+                  <h3 class="h5 fw-bold text-white mb-1">Crimson &amp; Gold Milestone</h3>
+                  <p class="small text-white-50 mb-0">Heart foil balloons, candle glow &amp; romantic ring arch</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BIRTHDAY DECORATION GALLERY (FILTERABLE + LIGHTBOX)
+         ========================================================= -->
+    <section id="gallery" class="ch-section ch-bg-pink py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-4" data-aos="fade-up">
+          <span class="ch-section-eyebrow">Inspiration &amp; Setups</span>
+          <h2 class="ch-section-title mt-2">Birthday Decoration <span class="text-primary">Gallery</span></h2>
+          <p class="text-muted mb-0">
+            Explore our favourite decoration styles by category. Click any photo to view full details.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" role="group"
+          aria-label="Gallery category filters" data-aos="fade-up">
+          <button type="button" class="btn ch-filter-btn active" data-filter="all">All Setups</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="kids">Kids Birthday</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="balloon">Balloon Decoration</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="theme">Theme Birthday</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="home">Home Decoration</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="surprise">Surprise Birthday</button>
+          <button type="button" class="btn ch-filter-btn" data-filter="anniversary">Anniversary Decoration</button>
+        </div>
+
+        <!-- Responsive Masonry-Style Grid Gallery -->
+        <div class="ch-gallery-masonry" id="galleryGrid">
+          <div class="ch-gallery-item" data-category="kids" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/kids-1.jpg"
+              data-category-label="Kids Birthday" data-title="Jungle Safari Kids Birthday Setup"
+              data-caption="Colourful jungle themed balloon backdrop with playful animal props and cake stand.">
+              <img src="images/gallery/kids-1.jpg" alt="Jungle Safari Kids Birthday Setup">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Kids Birthday</span>
+                <h3 class="h6 text-white fw-bold mb-1">Jungle Safari Kids Birthday</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="balloon" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card ch-tall" data-img="images/gallery/balloon-1.jpg"
+              data-category-label="Balloon Decoration" data-title="Royal Blue, Gold &amp; Red Balloon Arch"
+              data-caption="Grand spiral and organic balloon column and entrance arch for unforgettable birthday photos.">
+              <img src="images/gallery/balloon-1.jpg" alt="Royal Blue, Gold and Red Balloon Arch">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Balloon Decoration</span>
+                <h3 class="h6 text-white fw-bold mb-1">Royal Celebration Balloon Arch</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="theme" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/theme-1.jpg"
+              data-category-label="Theme Birthday" data-title="Royal Garden Colour Birthday Theme"
+              data-caption="Vibrant royal blue, golden yellow, red, and coral balloon arch with fairy lights and cake pedestal.">
+              <img src="images/gallery/theme-1.jpg" alt="Royal Garden Colour Birthday Theme">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Theme Birthday</span>
+                <h3 class="h6 text-white fw-bold mb-1">Royal Garden Colour Theme</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="home" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card ch-tall" data-img="images/gallery/home-1.jpg"
+              data-category-label="Home Decoration" data-title="Warm Living Room Birthday Arrangement"
+              data-caption="Home birthday decoration with foil balloons, fairy curtain lights, and bouquet corners.">
+              <img src="images/gallery/home-1.jpg" alt="Warm Living Room Birthday Arrangement">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Home Decoration</span>
+                <h3 class="h6 text-white fw-bold mb-1">Living Room Fairy Light Setup</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="surprise" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/surprise-1.jpg"
+              data-category-label="Surprise Birthday" data-title="Romantic Room Surprise Birthday Setup"
+              data-caption="Ceiling floating balloons with curling ribbons, warm fairy lights, and marquee letters.">
+              <img src="images/gallery/surprise-1.jpg" alt="Surprise Birthday Room Decoration">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Surprise Birthday</span>
+                <h3 class="h6 text-white fw-bold mb-1">Midnight Surprise Room</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="anniversary" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/anniversary-1.jpg"
+              data-category-label="Anniversary Decoration" data-title="Crimson &amp; Gold Anniversary Ring Backdrop"
+              data-caption="Candlelit anniversary decoration with heart foil balloons and elegant floral-balloon ring.">
+              <img src="images/gallery/anniversary-1.jpg" alt="Anniversary Decoration Ring Backdrop">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Anniversary Decoration</span>
+                <h3 class="h6 text-white fw-bold mb-1">Crimson &amp; Gold Anniversary</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="kids" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/kids-2.jpg"
+              data-category-label="Kids Birthday" data-title="Rainbow &amp; Clouds Kids Party Table"
+              data-caption="Cheerful rainbow balloon garland with pastel cake table styling and confetti accents.">
+              <img src="images/gallery/kids-2.jpg" alt="Rainbow Kids Birthday Table Setup">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Kids Birthday</span>
+                <h3 class="h6 text-white fw-bold mb-1">Rainbow &amp; Clouds Party</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="balloon" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/balloon-2.jpg"
+              data-category-label="Balloon Decoration" data-title="Pastel Arch &amp; Gift Corner Balloon Garland"
+              data-caption="Soft pastel balloon garland framing an arched backdrop with wrapped birthday gifts and flowers.">
+              <img src="images/gallery/balloon-2.jpg" alt="Pastel Arch Balloon Garland">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Balloon Decoration</span>
+                <h3 class="h6 text-white fw-bold mb-1">Cake Table Balloon Garland</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="ch-gallery-item" data-category="theme" data-aos="zoom-in">
+            <button type="button" class="ch-gallery-card" data-img="images/gallery/theme-2.jpg"
+              data-category-label="Theme Birthday" data-title="Gold Shimmer Glamour Birthday Theme"
+              data-caption="Sparkling champagne-gold sequin backdrop with Happy Birthday neon sign and vibrant balloon garland.">
+              <img src="images/gallery/theme-2.jpg" alt="Gold Shimmer Glamour Birthday Theme">
+              <div class="ch-gallery-overlay">
+                <span class="ch-gallery-cat">Theme Birthday</span>
+                <h3 class="h6 text-white fw-bold mb-1">Gold Shimmer Glamour Theme</h3>
+                <span class="ch-zoom-pill"><i class="bi bi-arrows-fullscreen me-1"></i>View Setup</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CELEBRATION ITEMS (WHATSAPP ENQUIRY — NO PRICES)
+         ========================================================= -->
+    <section id="items" class="ch-section bg-white py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">Party Essentials</span>
+          <h2 class="ch-section-title mt-2">Celebration <span class="text-danger">Items</span></h2>
+          <p class="text-muted mb-0">
+            Everything you need for an unforgettable birthday celebration. Tap <strong>Enquire Now</strong> on any item
+            to message us directly on WhatsApp!
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Item 1 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/colourful-balloons.jpg" alt="Colourful Balloons" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Colourful Balloons</h3>
+                <p class="ch-product-desc">Vibrant metallic, pastel &amp; matte latex balloons in assorted party
+                  colours.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Colourful Balloons">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/birthday-banners.jpg" alt="Birthday Banners" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Birthday Banners</h3>
+                <p class="ch-product-desc">Glitter, foil &amp; themed "Happy Birthday" bunting banners for walls &amp;
+                  backdrops.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Birthday Banners">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/birthday-caps.jpg" alt="Birthday Caps" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Birthday Caps</h3>
+                <p class="ch-product-desc">Fun cone party caps, pom-pom hats &amp; sparkling birthday crowns for guests.
+                </p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Birthday Caps">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/party-poppers.jpg" alt="Party Poppers" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Party Poppers</h3>
+                <p class="ch-product-desc">Confetti &amp; streamer poppers to make the cake-cutting moment burst with
+                  joy.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Party Poppers">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/birthday-candles.jpg" alt="Birthday Candles" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Birthday Candles</h3>
+                <p class="ch-product-desc">Number candles, spiral metallic candles, magic relighting &amp; sparkler
+                  candles.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Birthday Candles">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/cake-toppers.jpg" alt="Cake Toppers" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Cake Toppers</h3>
+                <p class="ch-product-desc">Stylish acrylic, glitter &amp; themed cake toppers that elevate every
+                  birthday cake.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn" data-item="Cake Toppers">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/party-kits.jpg" alt="Party Decoration Kits" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Party Decoration Kits</h3>
+                <p class="ch-product-desc">All-in-one DIY birthday combo kits with balloons, curtains, banner &amp;
+                  tape.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Party Decoration Kits">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/foil-balloons.jpg" alt="Foil Balloons" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Foil Balloons</h3>
+                <p class="ch-product-desc">Shiny metallic number, letter, star &amp; heart foil balloons in vibrant
+                  shades.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Foil Balloons">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 9 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/birthday-backdrops.jpg" alt="Birthday Backdrops" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Birthday Backdrops</h3>
+                <p class="ch-product-desc">Metallic fringe foil curtains, sequin panels &amp; printed celebration
+                  backdrops.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Birthday Backdrops">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 10 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/confetti.jpg" alt="Confetti" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Confetti</h3>
+                <p class="ch-product-desc">Sparkling metallic &amp; colourful tissue confetti for balloons, tables &amp;
+                  photos.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn" data-item="Confetti">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 11 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/party-props.jpg" alt="Party Props" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Party Props</h3>
+                <p class="ch-product-desc">Playful photo booth props, party glasses, sashes &amp; funny celebration
+                  cutouts.</p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn" data-item="Party Props">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Item 12 -->
+          <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up">
+            <article class="ch-product-card h-100">
+              <div class="ch-product-img-wrap">
+                <img src="images/products/decorative-lights.jpg" alt="Decorative Lights" class="ch-product-img">
+              </div>
+              <div class="ch-product-body">
+                <h3 class="ch-product-title">Decorative Lights</h3>
+                <p class="ch-product-desc">Warm LED fairy string lights, curtain lights &amp; neon birthday sign glow.
+                </p>
+                <button type="button" class="btn ch-btn-whatsapp-sm w-100 product-enquire-btn"
+                  data-item="Decorative Lights">
+                  <i class="bi bi-whatsapp me-1"></i> Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WHY CHOOSE CELEBRATION HOUSE?
+         ========================================================= -->
+    <section id="why-us" class="ch-section ch-bg-pink py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">The Celebration House Promise</span>
+          <h2 class="ch-section-title mt-2">Why Choose <span class="text-primary">Celebration House?</span></h2>
+          <p class="text-muted mb-0">
+            Every celebration matters to us. We combine joyful creativity, quality essentials, and friendly service to
+            bring your birthday vision to life.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-blue h-100">
+              <div class="ch-why-icon"><i class="bi bi-palette2"></i></div>
+              <h3 class="h5 fw-bold mb-2">Creative Decoration Ideas</h3>
+              <p class="text-muted mb-0">Fresh, colourful concepts and trendy balloon styles designed to make your party
+                stand out.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-red h-100">
+              <div class="ch-why-icon"><i class="bi bi-cake2-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Beautiful Birthday Setups</h3>
+              <p class="text-muted mb-0">Picture-perfect backdrops, balloon arches, and warm lighting arranged with care
+                and precision.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-gold h-100">
+              <div class="ch-why-icon"><i class="bi bi-patch-check-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Quality Celebration Items</h3>
+              <p class="text-muted mb-0">Durable balloons, vivid banners, glittering toppers, and safe party essentials
+                that look great all day.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-orange h-100">
+              <div class="ch-why-icon"><i class="bi bi-sliders2"></i></div>
+              <h3 class="h5 fw-bold mb-2">Customized Arrangements</h3>
+              <p class="text-muted mb-0">Personalized colour combinations, themes, and room layouts tailored around your
+                space and preferences.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-blue h-100">
+              <div class="ch-why-icon"><i class="bi bi-piggy-bank-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Affordable Celebration Options</h3>
+              <p class="text-muted mb-0">Flexible decoration packages and DIY celebration items suited for cozy home
+                surprises or grand parties.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <div class="ch-why-card ch-why-red h-100">
+              <div class="ch-why-icon"><i class="bi bi-chat-heart-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Friendly Customer Support</h3>
+              <p class="text-muted mb-0">Quick, warm guidance from planning your first idea right up to your special
+                celebration day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HOW IT WORKS (4-STEP TIMELINE)
+         ========================================================= -->
+    <section id="how-it-works" class="ch-section bg-white py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">Simple &amp; Stress-Free</span>
+          <h2 class="ch-section-title mt-2">How It <span class="text-danger">Works</span></h2>
+          <p class="text-muted mb-0">
+            Planning your dream birthday decoration takes just four joyful steps.
+          </p>
+        </div>
+
+        <div class="ch-timeline position-relative">
+          <div class="ch-timeline-line d-none d-lg-block" aria-hidden="true"></div>
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+              <div class="ch-step-card text-center h-100">
+                <div class="ch-step-num">01</div>
+                <div class="ch-step-icon ch-step-blue">
+                  <i class="bi bi-calendar2-heart"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Choose Your Celebration</h3>
+                <p class="small text-muted mb-0">Tell us if it's a kids birthday, surprise setup, home celebration,
+                  anniversary, or baby welcome.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+              <div class="ch-step-card text-center h-100">
+                <div class="ch-step-num">02</div>
+                <div class="ch-step-icon ch-step-red">
+                  <i class="bi bi-balloon-fill"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Select Your Decoration</h3>
+                <p class="small text-muted mb-0">Pick from our vibrant balloon arches, theme setups, backdrops, or
+                  celebration item combos.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+              <div class="ch-step-card text-center h-100">
+                <div class="ch-step-num">03</div>
+                <div class="ch-step-icon ch-step-gold">
+                  <i class="bi bi-magic"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Customize Your Requirements</h3>
+                <p class="small text-muted mb-0">Share your preferred colours, name banner, date, and venue details
+                  effortlessly on WhatsApp.</p>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+              <div class="ch-step-card text-center h-100">
+                <div class="ch-step-num">04</div>
+                <div class="ch-step-icon ch-step-orange">
+                  <i class="bi bi-stars"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-2">Enjoy Your Special Day!</h3>
+                <p class="small text-muted mb-0">Relax and celebrate with your loved ones in a joyful, photo-ready party
+                  space!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CUSTOMER TESTIMONIALS (SWIPER.JS)
+         NOTE: Sample placeholder testimonials until verified customer reviews are added.
+         ========================================================= -->
+    <section id="testimonials" class="ch-section ch-bg-pink py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">Happy Celebrations</span>
+          <h2 class="ch-section-title mt-2">What Families <span class="text-primary">Say</span></h2>
+          <p class="text-muted mb-0">
+            Smiles from memorable birthday surprises, kids themes, and joyful home setups.
+          </p>
+        </div>
+
+        <div class="swiper testimonialSwiper pb-5" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <!-- Placeholder Testimonial 1 -->
+            <div class="swiper-slide h-auto">
+              <article class="ch-testimonial-card h-100">
+                <div class="ch-stars mb-3" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="ch-testimonial-text">
+                  "Celebration House transformed our living room for my daughter's 6th birthday! The rainbow balloon
+                  arch and fairy lights looked magical, and every child loved the party caps and props."
+                </p>
+                <div class="d-flex align-items-center gap-3 mt-auto pt-3 border-top">
+                  <div class="ch-avatar bg-primary">PS</div>
+                  <div>
+                    <strong class="d-block">Priya Sharma</strong>
+                    <small class="text-muted">Kids Birthday Decoration</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Placeholder Testimonial 2 -->
+            <div class="swiper-slide h-auto">
+              <article class="ch-testimonial-card h-100">
+                <div class="ch-stars mb-3" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="ch-testimonial-text">
+                  "Booked a midnight surprise birthday setup for my husband. The ceiling balloons, photo ribbons, and
+                  warm lights created the happiest surprise ever. Super smooth coordination!"
+                </p>
+                <div class="d-flex align-items-center gap-3 mt-auto pt-3 border-top">
+                  <div class="ch-avatar bg-danger">AK</div>
+                  <div>
+                    <strong class="d-block">Ananya Kapoor</strong>
+                    <small class="text-muted">Surprise Birthday Setup</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Placeholder Testimonial 3 -->
+            <div class="swiper-slide h-auto">
+              <article class="ch-testimonial-card h-100">
+                <div class="ch-stars mb-3" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="ch-testimonial-text">
+                  "Picked up a full party decoration kit, foil balloons, and custom cake toppers from Celebration House.
+                  Everything matched beautifully and made our home birthday feel like a grand celebration."
+                </p>
+                <div class="d-flex align-items-center gap-3 mt-auto pt-3 border-top">
+                  <div class="ch-avatar ch-bg-orange">RM</div>
+                  <div>
+                    <strong class="d-block">Rohan Mehta</strong>
+                    <small class="text-muted">Celebration Items &amp; Home Decor</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Placeholder Testimonial 4 -->
+            <div class="swiper-slide h-auto">
+              <article class="ch-testimonial-card h-100">
+                <div class="ch-stars mb-3" aria-label="5 out of 5 stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p class="ch-testimonial-text">
+                  "We celebrated our parents' anniversary and our baby's welcome party with their arrangements. Both
+                  setups were creative, neat, and filled the whole house with festive energy!"
+                </p>
+                <div class="d-flex align-items-center gap-3 mt-auto pt-3 border-top">
+                  <div class="ch-avatar bg-warning text-dark">NV</div>
+                  <div>
+                    <strong class="d-block">Neha Verma</strong>
+                    <small class="text-muted">Anniversary &amp; Baby Celebration</small>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT & BOOKING SECTION + CONTACT INFORMATION
+         ========================================================= -->
+    <section id="contact" class="ch-section bg-white py-6">
+      <div class="container">
+        <div class="text-center max-w-680 mx-auto mb-5" data-aos="fade-up">
+          <span class="ch-section-eyebrow">Plan With Us</span>
+          <h2 class="ch-section-title mt-2">Let's Plan Your <span class="text-danger">Perfect Celebration!</span></h2>
+          <p class="text-muted mb-0">
+            Have a birthday coming up? Tell us about your celebration, and let's make it special!
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Booking Enquiry Form -->
+          <div class="col-lg-7" data-aos="fade-right">
+            <div class="ch-contact-form-card h-100">
+              <div class="d-flex align-items-center gap-2 mb-4">
+                <span class="ch-form-badge"><i class="bi bi-whatsapp"></i></span>
+                <div>
+                  <h3 class="h5 fw-bold mb-0">Celebration Booking &amp; Enquiry Form</h3>
+                  <small class="text-muted">Fill in your details below to prepare your WhatsApp enquiry</small>
+                </div>
+              </div>
+
+              <form id="bookingForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label fw-semibold">Full Name <span
+                        class="text-danger">*</span></label>
+                    <input type="text" class="form-control ch-input" id="fullName" name="fullName"
+                      placeholder="e.g. Aarav Patel" required minlength="2">
+                    <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="mobileNumber" class="form-label fw-semibold">Mobile Number <span
+                        class="text-danger">*</span></label>
+                    <input type="tel" class="form-control ch-input" id="mobileNumber" name="mobileNumber"
+                      placeholder="e.g. +91 98765 43210" required pattern="^[+]?[0-9\s\-]{10,16}$">
+                    <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label fw-semibold">Email Address <span
+                        class="text-danger">*</span></label>
+                    <input type="email" class="form-control ch-input" id="emailAddress" name="emailAddress"
+                      placeholder="e.g. you@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="celebrationType" class="form-label fw-semibold">Celebration Type <span
+                        class="text-danger">*</span></label>
+                    <select class="form-select ch-input" id="celebrationType" name="celebrationType" required>
+                      <option value="" selected disabled>Choose celebration type...</option>
+                      <option value="Birthday Party Decoration">Birthday Party Decoration</option>
+                      <option value="Kids Birthday Decoration">Kids Birthday Decoration</option>
+                      <option value="Balloon Decoration">Balloon Decoration</option>
+                      <option value="Theme-Based Birthday Setup">Theme-Based Birthday Setup</option>
+                      <option value="Surprise Birthday Decoration">Surprise Birthday Decoration</option>
+                      <option value="Home Birthday Decoration">Home Birthday Decoration</option>
+                      <option value="Anniversary Celebration">Anniversary Celebration</option>
+                      <option value="Baby Celebration">Baby Celebration</option>
+                      <option value="Celebration Items Enquiry">Celebration Items Enquiry</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a celebration type.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="preferredDate" class="form-label fw-semibold">Preferred Date <span
+                        class="text-danger">*</span></label>
+                    <input type="date" class="form-control ch-input" id="preferredDate" name="preferredDate" required>
+                    <div class="invalid-feedback">Please choose a valid upcoming celebration date.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="decorationReq" class="form-label fw-semibold">Decoration Requirements <span
+                        class="text-danger">*</span></label>
+                    <input type="text" class="form-control ch-input" id="decorationReq" name="decorationReq"
+                      placeholder="e.g. Balloon arch, theme colours, party items" required minlength="3">
+                    <div class="invalid-feedback">Please mention your decoration or item requirements.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="message" class="form-label fw-semibold">Message</label>
+                    <textarea class="form-control ch-input" id="message" name="message" rows="3"
+                      placeholder="Share venue/home location, favourite colours, age milestone, or special surprise notes..."></textarea>
+                  </div>
+
+                  <div class="col-12 pt-2">
+                    <button type="submit" class="btn ch-btn-whatsapp btn-lg w-100">
+                      <i class="bi bi-whatsapp me-2"></i>Prepare &amp; Continue to WhatsApp
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Honest WhatsApp Redirect / Manual Send Prompt (Never claims fake completion) -->
+              <div id="whatsappRedirectNotice" class="alert alert-info mt-4 d-none" role="status">
+                <div class="d-flex align-items-start gap-2">
+                  <i class="bi bi-info-circle-fill fs-5 mt-1"></i>
+                  <div class="w-100">
+                    <strong class="d-block mb-1">Your enquiry details are prepared for WhatsApp</strong>
+                    <p class="small mb-2">
+                      We attempted to open WhatsApp with your filled details. Your enquiry is only sent once you press
+                      <strong>Send</strong> inside WhatsApp. If WhatsApp did not open automatically, click the button
+                      below:
+                    </p>
+                    <a id="manualWhatsappLink" href="#" target="_blank" rel="noopener noreferrer"
+                      class="btn btn-sm btn-success fw-semibold">
+                      <i class="bi bi-whatsapp me-1"></i> Open Prepared Message in WhatsApp
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Information & Google Map -->
+          <div class="col-lg-5" data-aos="fade-left">
+            <div class="ch-info-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h4 fw-bold text-white mb-2">Celebration House</h3>
+                <p class="text-white-50 small mb-4">
+                  Decoration Product Shop &amp; Event Decoration Services — reach out for custom birthday decorations, surprise setups, or party supplies.
+                </p>
+
+                <ul class="list-unstyled ch-contact-list mb-4">
+                  <li>
+                    <span class="ch-ci-icon"><i class="bi bi-telephone-fill"></i></span>
+                    <div>
+                      <small class="d-block text-white-50">Phone Numbers</small>
+                      <a href="tel:+919004855596" class="text-white fw-semibold text-decoration-none"
+                        id="displayPhone">+91 9004855596</a>
+                      <span class="text-white-50 mx-1">/</span>
+                      <a href="tel:+919769032555" class="text-white fw-semibold text-decoration-none">+91 9769032555</a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="ch-ci-icon"><i class="bi bi-whatsapp"></i></span>
+                    <div>
+                      <small class="d-block text-white-50">WhatsApp</small>
+                      <a href="#" id="directWhatsappTextLink" target="_blank" rel="noopener noreferrer"
+                        class="text-white fw-semibold text-decoration-none">+91 9004855596</a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="ch-ci-icon"><i class="bi bi-envelope-fill"></i></span>
+                    <div>
+                      <small class="d-block text-white-50">Email Address</small>
+                      <a href="mailto:vijayofficial1982@gmail.com"
+                        class="text-white fw-semibold text-decoration-none">vijayofficial1982@gmail.com</a>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="ch-ci-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                    <div>
+                      <small class="d-block text-white-50">Business Address</small>
+                      <span class="text-white fw-medium">Shop No. 5, Rupal Darshan CHS, M.G Road, Dombivli West, 421202.</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="ch-ci-icon"><i class="bi bi-instagram"></i></span>
+                    <div>
+                      <small class="d-block text-white-50">Instagram</small>
+                      <a href="https://www.instagram.com/Celebration_house06/" target="_blank" rel="noopener noreferrer"
+                        class="text-white fw-semibold text-decoration-none">@Celebration_house06</a>
+                    </div>
+                  </li>
+                </ul>
+
+                <!-- Call & WhatsApp Action Buttons -->
+                <div class="row g-2 mb-4">
+                  <div class="col-6">
+                    <a href="#" id="contactWhatsappBtn" target="_blank" rel="noopener noreferrer"
+                      class="btn ch-btn-gold w-100 fw-bold">
+                      <i class="bi bi-whatsapp me-1"></i> WhatsApp Us
+                    </a>
+                  </div>
+                  <div class="col-6">
+                    <a href="tel:+919004855596" class="btn btn-light w-100 fw-bold text-primary">
+                      <i class="bi bi-telephone-outbound-fill me-1"></i> Call Now
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Embedded Google Map -->
+              <div class="ch-map-wrap rounded-3 overflow-hidden shadow-sm">
+                <iframe title="Celebration House Location Map — Dombivli West"
+                  src="https://maps.google.com/maps?q=Rupal%20Darshan%20CHS%2C%20MG%20Road%2C%20Dombivli%20West%2C%20421202&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%"
+                  height="210" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       PREMIUM FOOTER
+       ========================================================= -->
+  <footer class="ch-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-white border-opacity-10">
+        <!-- Brand Column -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="images/logo.png" alt="Celebration House Logo" class="ch-footer-logo">
+            <div>
+              <h2 class="h5 fw-bold text-white mb-0">Celebration House</h2>
+              <small class="text-warning fw-semibold">Make Every Celebration Special!</small>
+            </div>
+          </div>
+          <p class="text-white-50 small mb-3">
+            Your trusted destination for joyful birthday party decorations, colourful balloon arrangements, themed
+            setups, and all essential celebration items.
+          </p>
+          <p class="ch-footer-tagline mb-3">
+            <i class="bi bi-stars text-warning me-1"></i> "Making Every Celebration Beautiful!"
+          </p>
+          <!-- Social Media Icons -->
+          <div class="d-flex gap-2">
+            <a href="https://www.instagram.com/Celebration_house06/" target="_blank" rel="noopener noreferrer" class="ch-social-btn"
+              aria-label="Celebration House on Instagram (@Celebration_house06)"><i class="bi bi-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="ch-social-btn"
+              aria-label="Celebration House on Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="ch-social-btn"
+              aria-label="Celebration House on YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" id="footerWhatsappIcon" target="_blank" rel="noopener noreferrer" class="ch-social-btn"
+              aria-label="Chat with Celebration House on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h3 class="h6 fw-bold text-white mb-3">Quick Links</h3>
+          <ul class="list-unstyled ch-footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#decorations">Decorations</a></li>
+            <li><a href="#items">Celebration Items</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Services Links -->
+        <div class="col-lg-3 col-md-6 col-6">
+          <h3 class="h6 fw-bold text-white mb-3">Our Services</h3>
+          <ul class="list-unstyled ch-footer-links">
+            <li><a href="#services">Birthday Party Decoration</a></li>
+            <li><a href="#services">Kids Birthday Decoration</a></li>
+            <li><a href="#services">Balloon Decoration</a></li>
+            <li><a href="#services">Theme-Based Birthday Setup</a></li>
+            <li><a href="#services">Surprise Birthday Decoration</a></li>
+            <li><a href="#services">Home Birthday Decoration</a></li>
+            <li><a href="#services">Anniversary &amp; Baby Celebrations</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="col-lg-3 col-md-6">
+          <h3 class="h6 fw-bold text-white mb-3">Contact Information</h3>
+          <ul class="list-unstyled text-white-50 small ch-footer-contact">
+            <li class="mb-2"><i class="bi bi-geo-alt-fill text-warning me-2"></i>Shop No. 5, Rupal Darshan CHS, M.G Road,
+              Dombivli West, 421202.</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill text-warning me-2"></i><a href="tel:+919004855596"
+                class="text-white-50 text-decoration-none">+91 9004855596</a> / <a href="tel:+919769032555"
+                class="text-white-50 text-decoration-none">9769032555</a></li>
+            <li class="mb-2"><i class="bi bi-whatsapp text-warning me-2"></i><a href="#" id="footerWhatsappLink"
+                target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-none">WhatsApp
+                Enquiry</a></li>
+            <li class="mb-2"><i class="bi bi-envelope-fill text-warning me-2"></i><a
+                href="mailto:vijayofficial1982@gmail.com"
+                class="text-white-50 text-decoration-none">vijayofficial1982@gmail.com</a></li>
+            <li class="mb-2"><i class="bi bi-instagram text-warning me-2"></i><a
+                href="https://www.instagram.com/Celebration_house06/" target="_blank" rel="noopener noreferrer"
+                class="text-white-50 text-decoration-none">@Celebration_house06</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 gap-2 text-white-50 small">
+        <p class="mb-0">&copy; <span id="currentYear"></span> Celebration House. All Rights Reserved.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3 ch-footer-legal">
+          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+          <span aria-hidden="true">&bull;</span>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span aria-hidden="true">&bull;</span>
+          <a href="return-and-refund.html">Return &amp; Refund Policy</a>
+        </div>
+        <p class="mb-0">Making Every Celebration Beautiful!</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP & BACK-TO-TOP BUTTONS
+       ========================================================= -->
+  <a href="#" id="floatingWhatsappBtn" class="ch-floating-wa" target="_blank" rel="noopener noreferrer"
+    aria-label="Enquire on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="ch-wa-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <button type="button" id="backToTopBtn" class="ch-back-to-top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- =========================================================
+       GALLERY LIGHTBOX MODAL
+       ========================================================= -->
+  <div class="modal fade" id="galleryLightboxModal" tabindex="-1" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content ch-lightbox-content">
+        <div class="modal-header border-0 pb-1">
+          <div>
+            <span id="lightboxCategory" class="badge bg-warning text-dark mb-1"></span>
+            <h3 class="modal-title h5 fw-bold text-white" id="lightboxTitle">Decoration Setup</h3>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+            aria-label="Close lightbox"></button>
+        </div>
+        <div class="modal-body text-center position-relative">
+          <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            alt="Decoration preview" class="img-fluid rounded-3 ch-lightbox-img">
+          <p id="lightboxCaption" class="text-white-50 small mt-3 mb-0"></p>
+          <button type="button" class="btn ch-lightbox-nav ch-lightbox-prev" id="lightboxPrev"
+            aria-label="Previous gallery image">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button type="button" class="btn ch-lightbox-nav ch-lightbox-next" id="lightboxNext"
+            aria-label="Next gallery image">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+        <div class="modal-footer border-0 justify-content-between pt-0">
+          <span id="lightboxCounter" class="small text-white-50"></span>
+          <a href="#contact" id="lightboxBookBtn" class="btn ch-btn-gold btn-sm fw-bold">
+            <i class="bi bi-calendar-heart me-1"></i> Book Similar Setup
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SERVICE DETAIL MODAL
+       ========================================================= -->
+  <div class="modal fade" id="serviceDetailModal" tabindex="-1" aria-labelledby="serviceModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 overflow-hidden border-0 shadow-lg">
+        <div class="position-relative">
+          <img id="serviceModalImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            alt="Service preview" class="w-100 ch-service-modal-img">
+          <button type="button" class="btn-close ch-modal-close-pill" data-bs-dismiss="modal"
+            aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <span class="ch-section-eyebrow">Celebration House Service</span>
+          <h3 class="h4 fw-bold text-primary mt-1 mb-2" id="serviceModalTitle">Service</h3>
+          <p class="text-muted mb-4" id="serviceModalDesc"></p>
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" id="serviceModalBookBtn" class="btn ch-btn-red flex-grow-1">
+              <i class="bi bi-calendar-heart me-1"></i> Book This Celebration
+            </button>
+            <a href="#" id="serviceModalWaBtn" target="_blank" rel="noopener noreferrer"
+              class="btn ch-btn-whatsapp flex-grow-1">
+              <i class="bi bi-whatsapp me-1"></i> Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+
+  <!-- AOS 2.3.4 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper.js 11 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Custom Script -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
